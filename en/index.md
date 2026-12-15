@@ -1,6 +1,6 @@
 ---
 layout: home
-title: Projects
+title: 
 lang: en
 permalink: /en/
 pt_url: /

@@ -5,7 +5,7 @@ permalink: /projects/b-studio/
 redirect_from:
   - /products/b-studio/
 title: "B-Studio"
-description: "Um gestor de produção de animação"
+description: "Gestão de produção simples para animação 2D e 3D."
 categories:
   - other
 year: 2026

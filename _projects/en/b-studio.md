@@ -22,9 +22,9 @@ credits:
     name: "GNU General Public License v3.0"
 ---
 
-A simple tool for managing animation projects, organising production tasks, and tracking progress through the different stages of the animation pipeline. It helps structure projects, manage tasks, and keep production information organised in one place.
+A simple tool for managing 2D and 3D animation projects. It lets you organise assets and shots on a board or in tables, assign tasks, track their status and each project's progress, count frames and create your own templates. It brings production information and your team together in one place.
 
-Data is stored locally in the browser and can be imported and exported in JSON format, making it possible to create backups and transfer project information between devices.
+Data is stored locally in the browser, encrypted and password-protected. It can be saved to a JSON file to create backups or move information between devices, with automatic saving in Chrome and Edge once the file is connected.
 
 Try it <a class="home-card__link" href="https://balborinho.com/B-Studio/">here</a>. The source code is available in the <a class="home-card__link" href="https://github.com/balborinho/B-Studio">GitHub repository</a>.
 

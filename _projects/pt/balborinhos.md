@@ -20,6 +20,7 @@ technique: "Várias"
 duration: "2'"
 language: none
 status: in-production
+tracker: "https://balborinho.com/projects/balborinhos/tracker/"
 credits:
   - role: "Realização"
     name: "Nelson Gonçalves"

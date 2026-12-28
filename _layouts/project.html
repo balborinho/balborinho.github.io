@@ -30,7 +30,7 @@ layout: default
     <h2 id="credits-title">{% if page.lang == 'en' %}Credits{% else %}Créditos{% endif %}</h2>
     <dl>
       {% for credit in page.credits %}<div><dt>{{ credit.role }}</dt><dd>{{ credit.name | join: ", " }}</dd></div>{% endfor %}
-      {% if page.tracker %}<div><dt></dt><dd><a href="{{ page.tracker }}">{% if page.lang == 'en' %}Tracker{% else %}Gestor{% endif %}</a></dd></div>{% endif %}
+      {% if page.tracker %}<div><dt>{% if page.lang == 'en' %}Tracker{% else %}Gestor{% endif %}</dt><dd><a href="{{ page.tracker }}">{% if page.lang == 'en' %}Active{% else %}Ativo{% endif %}</a></dd></div>{% endif %}
   
     </dl>
   </section>

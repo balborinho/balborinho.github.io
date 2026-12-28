@@ -33,10 +33,6 @@ layout: default
   
     </dl>
 </section>
-    <section class="credits" >
-    <h2>{% if page.lang == 'en' %}Production tracking{% else %}Gestão de produção{% endif %}</h2>
-    {% if page.tracker %}<div><a href="{{ page.tracker }}">{% if page.lang == 'en' %}Active{% else %}Ativa{% endif %}</a>{% else %}{% if page.lang == 'en' %}Inactive{% else %}Inativa{% endif %}</div>{% endif %}
-  </section>
   {% endif %}
   {% if page.external_url and page.external_url != "" %}<p><a class="text-link" href="{{ page.external_url }}" target="_blank" rel="noopener">{% if page.lang == 'en' %}Watch / Explore project ↗{% else %}Ver / Explorar projeto ↗{% endif %}</a></p>{% endif %}
 </article>

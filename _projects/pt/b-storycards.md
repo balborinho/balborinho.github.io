@@ -26,5 +26,3 @@ Uma ferramenta simples para organizar ideias, estruturar narrativas e planear se
 Os dados podem ser exportados e importados em formato CSV, permitindo guardar cópias de segurança e partilhar informação entre utilizadores ou dispositivos.
 
 Pode ser experimentada <a class="home-card__link" href="https://balborinho.com/B-StoryCards/">aqui</a>. O código-fonte está disponível no  <a class="home-card__link" href="https://github.com/balborinho/B-StoryCards">repositório GitHub</a>.
-
-em uso (atualizações se necessário)

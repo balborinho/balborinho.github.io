@@ -26,5 +26,3 @@ Uma ferramenta simples para organizar e acompanhar informação relacionada com 
 Os dados são guardados localmente no navegador. A aplicação permite importar e exportar ficheiros JSON, possibilitando criar cópias de segurança e partilhar informação entre utilizadores ou dispositivos.
 
 Pode ser experimentada <a class="home-card__link" href="https://balborinho.com/B-Festival/">aqui</a>. O código-fonte está disponível no <a class="home-card__link" href="https://github.com/balborinho/B-Festival/">repositório GitHub</a>.
-
-em uso (atualizações se necessário)

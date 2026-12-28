@@ -27,8 +27,12 @@ credits:
     name: "Nelson Gonçalves"
   - role: "Produtora"
     name: "Balborinho"
+  - role: "Gestão"
+    name: "https://balborinho.com/projects/balborinhos/tracker/"
 
 ---
 **Experiências e aprendizagens**
 
 Algumas experiências e exercícios para aprender, treinar e testar novas e velhas técnicas.
+
+

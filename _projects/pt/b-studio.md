@@ -14,7 +14,7 @@ featured: true
 order: 7
 thumbnail: /assets/images/projects/b-studio/cover.jpg
 hero: /assets/images/projects/b-studio/hero.jpg
-status: completed
+status: in-development
 credits:
   - role: "Dev"
     name: "Nelson Gonçalves"

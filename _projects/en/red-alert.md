@@ -8,7 +8,6 @@ title: "Red Alert!"
 description: "Revolution and class struggle in quick, humorous doses."
 categories:
   - series
-  - 3d
   - 2d  
 year: 2027-...
 featured: true

@@ -14,7 +14,9 @@ featured: false
 order: 6
 thumbnail: /assets/images/projects/bombing-4-democracy/cover.jpg
 hero: /assets/images/projects/bombing-4-democracy/hero.jpg
-technique: "Animação 3D"
+technique: 
+  - Animação 3D
+  - Animação 2D
 duration: "5'"
 language: en
 status: pre-production

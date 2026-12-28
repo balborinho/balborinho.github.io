@@ -18,6 +18,10 @@ Trabalhamos com Software Livre e Aberto por convicção ética e estética: acre
 
 Mas **Balborinho** é também burburinho, murmúrio coletivo — um ruído cheio de vida, feito de inquietação e ideias em movimento. Para nós, significa contar histórias que desobedecem, imaginar futuros possíveis e abrir espaço para outras formas de ver e de agir no mundo.
 
+## Apoie o Balborinho
+
+Se gosta do nosso trabalho, considere apoiar o **Balborinho** com um pequeno [contributo](https://paypal.me/nafergo). Cada ajuda, por mais pequena que seja, permite-nos continuar a criar animação independente.
+
  {% comment %}
 ## Quem se esconde no balborinho?
 

@@ -14,7 +14,7 @@ featured: false
 order: 6
 thumbnail: /assets/images/projects/still-around/cover.jpg
 hero: /assets/images/projects/still-around/hero.jpg
-technique: "Animação 2D digital"
+technique: "Animação 2D"
 duration: "5'"
 language: en
 status: pre-production

@@ -8,7 +8,6 @@ title: "Alerta Vermelho!"
 description: "Revolução e luta de classes em doses rápidas e com humor."
 categories:
   - series
-  - 3d
   - 2d  
 year: 2027-...
 featured: true

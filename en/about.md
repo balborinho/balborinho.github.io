@@ -18,6 +18,10 @@ We work with Free and Open Source Software out of ethical and aesthetic convicti
 
 But **Balborinho** also means hubbub, a collective murmur — a living noise made of unrest and ideas in motion. For us, it means telling stories that disobey, imagining possible futures, and opening space for other ways of seeing and acting in the world.
 
+## Support Balborinho
+
+If you enjoy our work, consider supporting **Balborinho** with a small [contribution](https://paypal.me/nafergo). Every bit of support, however small, helps us continue creating independent animation.
+
  {% comment %}
 ## Who hides within the balborinho?
 

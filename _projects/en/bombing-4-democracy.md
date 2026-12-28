@@ -9,12 +9,15 @@ description: "An ironic take on violence and on who truly benefits from “force
 categories:
   - short
   - 3d
+  - 2d
 year: 2027
 featured: false
 order: 6
 thumbnail: /assets/images/projects/bombing-4-democracy/cover.jpg
 hero: /assets/images/projects/bombing-4-democracy/hero.jpg
-technique: "Digital 2D animation (frame by frame)"
+technique:
+  - 3D animation
+  - 2D animation
 duration: "5'"
 language: en
 status: pre-production

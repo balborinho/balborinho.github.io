@@ -16,7 +16,7 @@ layout: default
     {% if page.language %}<div><dt>{% if page.lang == 'en' %}Language{% else %}Língua{% endif %}</dt><dd>{{ page.language }}</dd></div>{% endif %}
     {% if page.status %}<div><dt>{% if page.lang == 'en' %}Status{% else %}Estado{% endif %}</dt><dd>{{ status_labels[page.lang] | default: page.status }}</dd></div>{% endif %}
     {% if page.year %}<div><dt>{% if page.lang == 'en' %}Year{% else %}Ano{% endif %}</dt><dd>{{ page.year }}</dd></div>{% endif %}
-    {% if page.tracker %}<div><dt>{% if page.lang == 'en' %}Tracker{% else %}Gestor{% endif %}</dt><dd>{{ page.tracker }}</dd></div>{% endif %}
+    {% if page.tracker %}<div><dt></dt><dd><a href="{{ page.tracker }}">{% if page.lang == 'en' %}Tracker{% else %}Gestor{% endif %}</a></dd></div>{% endif %}
   </dl>
   {% endif %}
   {% if page.videos and page.videos.size > 0 %}

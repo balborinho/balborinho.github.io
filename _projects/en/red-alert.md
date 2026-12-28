@@ -19,6 +19,7 @@ technique: "2D animation"
 duration: "2'"
 language: pt
 status: in-production
+tracker: "https://balborinho.com/projects/red-alert/tracker/"
 credits:
   - role: "Director"
     name: "Nelson Gonçalves"

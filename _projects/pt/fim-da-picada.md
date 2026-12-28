@@ -18,6 +18,7 @@ technique: "Animação 3D"
 duration: "8'"
 language: pt
 status: pre-production
+tracker: "https://balborinho.com/projects/fim-da-picada/tracker/"
 credits:
   - role: "Realização"
     name: "Nelson Gonçalves"

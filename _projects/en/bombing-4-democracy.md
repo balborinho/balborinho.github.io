@@ -18,6 +18,7 @@ technique: "Digital 2D animation (frame by frame)"
 duration: "5'"
 language: en
 status: pre-production
+tracker: "https://balborinho.com/projects/bombing-4-democracy/tracker/"
 credits:
   - role: "Director"
     name: "Nelson Gonçalves"

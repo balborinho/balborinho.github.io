@@ -32,7 +32,9 @@ layout: default
       {% for credit in page.credits %}<div><dt>{{ credit.role }}</dt><dd>{{ credit.name | join: ", " }}</dd></div>{% endfor %}
   
     </dl>
-    <h2 id="credits-title">{% if page.lang == 'en' %}Production tracking{% else %}Gestão de produção{% endif %}</h2>
+</section>
+    <section class="credits" >
+    <h2>{% if page.lang == 'en' %}Production tracking{% else %}Gestão de produção{% endif %}</h2>
     {% if page.tracker %}<div><a href="{{ page.tracker }}">{% if page.lang == 'en' %}Active{% else %}Ativa{% endif %}</a>{% else %}{% if page.lang == 'en' %}Inactive{% else %}Inativa{% endif %}</div>{% endif %}
   </section>
   {% endif %}

@@ -28,8 +28,6 @@ credits:
     name: "Nelson Gonçalves"
   - role: "Produtora"
     name: "Balborinho"
-  - role: "Gestão"
-    name: "https://balborinho.com/projects/balborinhos/tracker/"
 
 ---
 **Experiências e aprendizagens**

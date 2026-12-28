@@ -4,7 +4,7 @@ lang: en
 permalink: /en/projects/still-around/
 redirect_from:
   - /en/products/still-around/
-title: "Still Arond"
+title: "Still Around"
 description: "Sometimes, we only notice someone's presence when they are no longer there."
 categories:
   - short

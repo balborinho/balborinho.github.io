@@ -26,6 +26,6 @@ Uma ferramenta simples que [utilizamos](https://balborinho.com/studio/) para ger
 
 Os dados são guardados localmente no navegador, cifrados e protegidos por palavra-passe. Podem ser guardados num ficheiro JSON, para criar cópias de segurança ou transferir informação entre dispositivos, com gravação automática no Chrome e no Edge ao ligar o ficheiro.
 
-Pode ser experimentada <a class="home-card__link" href="https://balborinho.com/B-Studio/">aqui</a>. O código-fonte está disponível no <a class="home-card__link" href="https://github.com/balborinho/B-Studio">repositório GitHub</a>.
+Manual e código-fonte disponíveis no <a class="home-card__link" href="https://github.com/balborinho/B-Studio">repositório GitHub</a>.
 
 Atualizações quando necessário.

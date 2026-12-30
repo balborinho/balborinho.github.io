@@ -26,6 +26,6 @@ A simple tool we [use](https://balborinho.com/studio/) to track our 2D and 3D an
 
 Data is stored locally in the browser, encrypted and password-protected. It can be saved to a JSON file to create backups or move information between devices, with automatic saving in Chrome and Edge once the file is connected.
 
-Try it <a class="home-card__link" href="https://balborinho.com/B-Studio/">here</a>. The source code is available in the <a class="home-card__link" href="https://github.com/balborinho/B-Studio">GitHub repository</a>.
+Manual and the source code are available in the <a class="home-card__link" href="https://github.com/balborinho/B-Studio">GitHub repository</a>.
 
 Updates as needed.

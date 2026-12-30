@@ -43,6 +43,7 @@
     aria-label="Balborinho home"><img class="logo-icon" src="/assets/images/logo-icon.svg"><img class="logo-text" src="/assets/images/logo-text.svg"></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" data-label-open="{% if page.lang == 'en' %}Close{% else %}Fechar{% endif %}" data-label-closed="Menu"><span class="nav-toggle-label">Menu</span></button>
     <div class="site-menu" id="site-menu">
+      <div class="site-menu-inner">
       <nav class="site-nav" aria-label="{% if page.lang == 'en' %}Main navigation{% else %}Navegação principal{% endif %}">
         {% assign nav_items = site.data.navigation[page.lang] %}
         {% for item in nav_items %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endfor %}
@@ -50,6 +51,7 @@
       <div class="language-switch" role="group" aria-label="{% if page.lang == 'en' %}Language{% else %}Idioma{% endif %}">
         {% if page.lang == 'en' %}<a href="{{ pt_url | default: '/' | relative_url }}" hreflang="pt" lang="pt">PT</a><span aria-hidden="true">/</span><strong aria-current="true">EN</strong>
         {% else %}<strong aria-current="true">PT</strong><span aria-hidden="true">/</span><a href="{{ en_url | default: '/en/' | relative_url }}" hreflang="en" lang="en">EN</a>{% endif %}
+      </div>
       </div>
     </div>
   </header>

@@ -88,3 +88,23 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .logo-text{height: 1rem;}
 .logo-icon{ height: 1rem; float: left; margin-right: 1rem;}
 }
+
+/* Menu móvel: abertura e fecho animados */
+.site-menu-inner{display:contents}
+@media(max-width:760px){
+  .js .site-menu{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:0fr;margin-top:0;opacity:0;visibility:hidden;transition:grid-template-rows .3s ease,margin-top .3s ease,opacity .25s ease,visibility .3s}
+  .js .site-menu.is-open{display:grid;grid-template-rows:1fr;margin-top:12px;opacity:1;visibility:visible}
+  .site-menu-inner{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+  .site-menu-inner a:focus-visible{outline-offset:-2px}
+}
+@media(prefers-reduced-motion:reduce){.js .site-menu{transition:none}}
+
+/* Rodapé: logo numa linha e seta junto ao email */
+.wordmark.small{display:flex;align-items:center;gap:.5rem}
+.wordmark.small img{flex:none;max-width:none;float:none;margin:0}
+.site-footer>a:not(.wordmark){white-space:nowrap}
+@media(max-width:700px){
+  .site-footer{grid-template-columns:minmax(0,1fr);justify-items:start}
+  .site-footer p{grid-column:auto;grid-row:auto}
+  .site-footer .copyright{justify-self:start}
+}
